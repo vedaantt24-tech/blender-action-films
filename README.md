@@ -54,7 +54,7 @@ FILM=mystory FRDIR=C:/frames/mystory OUTDIR=C:/frames/mystory_out bash film_fini
 
 ## Status
 
-- Broken Shadow part 1, Golden Crown and Crown of All Shadows are finished films. Death Timer is still rendering: its shot list is here, its pictures will follow.
+- All four films are finished.
 - The general tools for new films were put together from the scripts of those films. Voice, word timing, cue check, preview and loading have been run on the demo story. The last steps (`film_render.sh`, `film_sound.py`, `film_finish.sh`) have not yet been run on it from start to finish.
 - Used only on Windows 11 so far.
 

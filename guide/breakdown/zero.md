@@ -7,6 +7,8 @@ Each entry gives the time, the frame numbers, what is said, what happens, and ho
 
 ## Shots 0 to 19
 
+![Shots 0 to 19](../pictures/zero_00.jpg)
+
 **0. Neon street, everyone glancing at a wrist**  
 0.00-0.97 s, frames 0-29 (0.97 s) | said: "In this world,"  
 Place: lower, light: neon | Effects: rain  
@@ -109,6 +111,8 @@ Camera: (1.2, -4.6, 3.4) to (-0.2, -4.2, 3.4), looking at (0.0, 2.8, 4.3), lens 
 
 
 ## Shots 20 to 39
+
+![Shots 20 to 39](../pictures/zero_01.jpg)
 
 **20. Flicking years across a table**  
 37.32-38.64 s, frames 1120-1159 (1.32 s) | said: "They traded years like cash."  
@@ -213,6 +217,8 @@ Camera: travels with the character | Sounds: tick 0.05 s, tick 1.00 s, tick 1.60
 
 ## Shots 40 to 59
 
+![Shots 40 to 59](../pictures/zero_02.jpg)
+
 **40. Dolly zoom**  
 81.20-82.35 s, frames 2436-2470 (1.15 s) | said: "My stomach dropped."  
 Place: over, light: neon | Who: Zane | Effects: rain  
@@ -315,6 +321,8 @@ Camera: (0.9, -2.6, 4.0) to (0.0, -2.2, 4.0), looking at (0.0, 2.5, 4.6), lens 3
 
 
 ## Shots 60 to 79
+
+![Shots 60 to 79](../pictures/zero_03.jpg)
 
 **60. Four drones drop into formation**  
 119.27-120.23 s, frames 3578-3607 (0.97 s) | said: ""Alert,""  
@@ -419,6 +427,8 @@ Camera: (0.9, -4.6, 2.8) to (-0.1, -4.3, 2.8), looking at (0.0, 3.4, 4.3), lens 
 
 ## Shots 80 to 99
 
+![Shots 80 to 99](../pictures/zero_04.jpg)
+
 **80. Wrists together, half joking**  
 160.03-161.24 s, frames 4801-4837 (1.21 s) | said: ""Are you here to arrest me?""  
 Place: over, light: neon | Who: Zane, Lyra | Effects: static crackle, rain  
@@ -521,6 +531,8 @@ Camera: (0.9, -3.4, 3.6) to (0.1, -3.1, 3.6), looking at (0.0, 2.6, 4.2), lens 3
 
 
 ## Shots 100 to 119
+
+![Shots 100 to 119](../pictures/zero_05.jpg)
 
 **100. Eyes up, straight into his**  
 202.31-204.39 s, frames 6070-6131 (2.08 s) | said: "Her golden eyes locked straight onto mine."  
@@ -625,6 +637,8 @@ Camera: (-0.8, -3.2, 3.7) to (-0.1, -3.2, 3.7), looking at (0.0, 2.4, 4.4), lens
 
 ## Shots 120 to 139
 
+![Shots 120 to 139](../pictures/zero_06.jpg)
+
 **120. Shows him**  
 244.30-246.03 s, frames 7329-7381 (1.74 s) | said: ""That’s why my wrist says ninety-nine."  
 Place: ledge, light: storm2 | Who: Zane, Lyra | Effects: floating digital clock, rain  
@@ -727,6 +741,8 @@ Camera: (-0.6, -3.0, 3.8) to (-0.1, -2.3, 3.8), looking at (0.0, 2.4, 4.4), lens
 
 
 ## Shots 140 to 159
+
+![Shots 140 to 159](../pictures/zero_07.jpg)
 
 **140. Tap, tap on the hologram**  
 299.24-302.43 s, frames 8978-9072 (3.19 s) | said: "She reached down and tapped the glowing hologram over her wrist."  
@@ -831,6 +847,8 @@ Camera: (-0.6, -3.2, 3.4) to (-0.1, -2.7, 3.4), looking at (0.0, 2.4, 4.2), lens
 
 ## Shots 160 to 179
 
+![Shots 160 to 179](../pictures/zero_08.jpg)
+
 **160. Cap tug, chin up**  
 346.27-348.97 s, frames 10389-10469 (2.70 s) | said: "I adjusted my backwards cap and looked straight up"  
 Place: ledge, light: storm2 | Who: Zane | Effects: rain  
@@ -933,6 +951,8 @@ Camera: (-0.6, -3.4, 3.7) to (-0.1, -3.4, 3.7), looking at (0.0, 2.6, 4.3), lens
 
 
 ## Shots 180 to 199
+
+![Shots 180 to 199](../pictures/zero_09.jpg)
 
 **180. Acts it out: walk, touch, break, leave**  
 400.76-403.38 s, frames 12023-12101 (2.63 s) | said: ""We walk in, touch the crystal, break it, and leave?""  
@@ -1037,6 +1057,8 @@ Camera: (0.8, -3.4, 3.3) to (0.0, -3.0, 3.3), looking at (0.0, 3.0, 4.3), lens 3
 
 ## Shots 200 to 219
 
+![Shots 200 to 219](../pictures/zero_10.jpg)
+
 **200. Both hands up, gold climbing her sleeves**  
 445.27-447.36 s, frames 13359-13420 (2.09 s) | said: "Lyra shouted, raising both hands."  
 Place: bridge, light: heaven | Who: Lyra | Effects: static crackle, gold sparks  
@@ -1139,6 +1161,8 @@ Camera: (0.5, -2.0, 4.0) to (0.1, -1.8, 4.0), looking at (-0.1, 3.4, 4.7), lens 
 
 
 ## Shots 220 to 239
+
+![Shots 220 to 239](../pictures/zero_11.jpg)
 
 **220. Six shields unravel into his wrist**  
 483.75-486.35 s, frames 14513-14590 (2.60 s) | said: "Their glowing shields drained straight into my wrist"  
@@ -1243,6 +1267,8 @@ Camera: (-1.0, -3.4, 3.2) to (0.0, -3.4, 3.2), looking at (0.5, 4.6, 3.9), lens 
 
 ## Shots 240 to 259
 
+![Shots 240 to 259](../pictures/zero_12.jpg)
+
 **240. Coat tails, gone**  
 527.76-528.71 s, frames 15833-15861 (0.96 s) | said: "He didn’t stay to fight."  
 Place: bridge, light: alarm | Who: Lyra's father  
@@ -1345,6 +1371,8 @@ Camera: (-1.4, -5.4, 2.2) to (0.2, -5.4, 2.2), looking at (0.0, 8.0, 5.2), lens 
 
 
 ## Shots 260 to 279
+
+![Shots 260 to 279](../pictures/zero_13.jpg)
 
 **260. Her wrist screams red**  
 568.05-569.67 s, frames 17042-17090 (1.62 s) | said: "Lyra’s wrist flashed bright red."  
@@ -1449,6 +1477,8 @@ Camera: (0.8, 0.6, 3.2) to (-0.1, 0.6, 3.2), looking at (-0.4, 6.4, 4.2), lens 2
 
 ## Shots 280 to 299
 
+![Shots 280 to 299](../pictures/zero_14.jpg)
+
 **280. Storm cut: lightning on the Spire**  
 610.92-612.57 s, frames 18328-18377 (1.65 s) | said: "live power line during a hurricane."  
 Place: vista, light: storm2 | Effects: lightning bolts, rain  
@@ -1551,6 +1581,8 @@ Camera: (-1.6, -7.0, 3.0) to (0.0, -7.0, 3.0), looking at (0.0, 18.0, 6.0), lens
 
 
 ## Shots 300 to 319
+
+![Shots 300 to 319](../pictures/zero_15.jpg)
 
 **300. Guards sit up; shields and golden clocks quietly fade**  
 648.57-650.26 s, frames 19458-19507 (1.69 s) | said: "not hurting a single person."  
@@ -1655,6 +1687,8 @@ Camera: (0.7, -2.6, 3.8) to (-0.1, -2.2, 3.8), looking at (0.0, 3.0, 4.4), lens 
 
 ## Shots 320 to 339
 
+![Shots 320 to 339](../pictures/zero_16.jpg)
+
 **320. Blue blooms**  
 695.15-698.71 s, frames 20855-20961 (3.56 s) | said: "A soft, steady, brand-new blue light bloomed around her wrist."  
 Place: core, light: starry | Who: Lyra | Effects: flying numbers, expanding light rings, gold dust  
@@ -1757,6 +1791,8 @@ Camera: travels with the character | Sounds: birds 0.10 s, wind 0.10 s, steps 0.
 
 
 ## Shots 340 to 353
+
+![Shots 340 to 353](../pictures/zero_17.jpg)
 
 **340. Two shadows on the road**  
 756.97-758.80 s, frames 22709-22763 (1.83 s) | said: "Except now, I don’t walk alone."  

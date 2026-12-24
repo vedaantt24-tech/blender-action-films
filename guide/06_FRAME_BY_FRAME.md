@@ -71,6 +71,18 @@ Kade's arms are already back while he roars. The wave starts low on "sending", r
 
 Black liquid opens from one point to the whole floor in about a second. The table sinks and tilts, plates slide in, and everybody jumps back with arms up at slightly different times. Then the cut goes low over the bubbles.
 
+## 9. The clock reaches zero (Death Timer, shots 45 to 46)
+
+![Clock hits zero](pictures/frames_09_clock_hits_zero.jpg)
+
+The red close-up holds on "one". The cut at 2573 changes everything at once: red to blue, close to far, front to back. The burst starts on the second frame of the new shot, ink follows at 2576 to 2578 (normal, then inverted), then rays and a ring. By 2590 only rain and the clock are left, and that quiet is the point.
+
+## 10. Blocking the batons (Death Timer, shot 217)
+
+![Block](pictures/frames_10_block.jpg)
+
+Zane holds the pose for ten frames before contact. White flash at 14366, ink at 14368, colour back by 14370. After that the lightning keeps moving for the rest of the shot, gold from the batons and blue from his timer, so the hold still feels alive.
+
 ## Make your own strip
 
 ```

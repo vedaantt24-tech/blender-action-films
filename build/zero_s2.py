@@ -87,13 +87,13 @@ def _(u,d,k,t):                                                   # the rich, fo
     show('clouds',(0,0,-5)); ELITE([(claire,-2.4,3.4,20,'96:00:00'),(vale,2.4,3.4,-20,'94:00:00')],t); z=ss((u-.5)/.6); B_['gob'].set((t*1.1)%1,(0,3,4),3,-2,(4,1,1),life=1); cam_((-1.2+1.4*k,-5.0+.4*k,3.0),(0,3.4,4.5),27,-3+3*k)
 @shot('looking down at her','ledge','storm2',[('ping',.4)])
 def _(u,d,k,t):                                                   # disgust
-    _RAIN(t); put(lyra,(0,2.5,0),-10,1,wide=.95,mouth='flat',op=.2,aR=(70+4*math.sin(t*3),4),aL=(20,40),head=(14,10+3*math.sin(t*3)),lean=5); LCK(t,sc=.5,dz=1.1); GL(320,.8); cam_((.9-1.1*k,-3.4+.3*k,3.8),(-.2,2.4,4.4),30,4-5*k)
+    _RAIN(t); put(lyra,(0,2.5,0),-10,1,wide=.95,mouth='flat',op=.2,aR=(70+4*math.sin(t*3),4),aL=(20,40),head=(14,10+3*math.sin(t*3)),lean=5); HOLO('99:00:00','g',(-.05-.15*k,1.9,6.05+.05*math.sin(t*3)),.42); GL(320,.8); cam_((.9-1.1*k,-3.4+.3*k,3.8),(-.2,2.4,4.4),30,4-5*k)
 @shot('with pure disgust','ledge','storm2',[('swish',.3)])
 def _(u,d,k,t):                                                   # swats at it; it won't go away
-    _RAIN(t); z=math.sin(max(0,min(1,(u-.2)/.35))*3.14); put(lyra,(0,2.5,0),4,1,wide=.95,mouth='flat',op=.5*z,aR=(74,6),aL=(L(20,96,z),L(30,-40,z)),head=(10-14*z,-14*z),lean=6); LCK(t,sc=.46*(1+.25*math.sin(t*40)*z)); GL(320,.8); cam_((-.8+.7*k,-3.2,3.7),(0,2.4,4.4),31,-4+5*k,.02*z)
+    _RAIN(t); z=math.sin(max(0,min(1,(u-.2)/.35))*3.14); put(lyra,(0,2.5,0),4,1,wide=.95,mouth='flat',op=.5*z,aR=(74,6),aL=(L(20,96,z),L(30,-40,z)),head=(10-14*z,-14*z),lean=6); HOLO('99:00:00','g',(0,1.9,6.05+.05*math.sin(t*3)),.42*(1+.25*math.sin(t*40)*z)); GL(320,.8); cam_((-.8+.7*k,-3.2,3.7),(0,2.4,4.4),31,-4+5*k,.02*z)
 @shot(sg(90),'ledge','storm2',[('ping',.8)])
 def _(u,d,k,t):                                                   # shows him
-    _RAIN(t); TWO(t,op=.6*talk(t),lk=dict(aR=(88,14),lean=7,head=(-2,8)),zk=dict(head=(-6,-8),lean=6)); LCK(t,sc=.44,dz=1.2); GL(320); cam_((-1.0+1.0*k,-4.0+.4*k,3.4),(.2,2.6,4.5),29,-3+3*k)
+    _RAIN(t); TWO(t,op=.6*talk(t),lk=dict(aR=(88,14),lean=7,head=(-2,8)),zk=dict(head=(-6,-8),lean=6)); HOLO('99:00:00','g',(lyra.root.location.x-.55,2.2,6.2+.05*math.sin(t*3)),.40); GL(320); cam_((-1.0+1.0*k,-4.0+.4*k,3.4),(.2,2.6,4.5),29,-3+3*k)
 @shot(sg(91),'lower','neon',[('whoosh',.2),('glug',.7)])
 def _(u,d,k,t):                                                   # a whole crowd, all fading to grey
     rain(t); L_=((stu[0],-4.0,5.0),(stu[1],-2.0,3.6),(stu[2],2.0,3.6),(stu[3],4.0,5.0),(stu[4],0,5.6)); z=ss(u/1.8); [put(c,(x,y,0),-x*4,1,wide=1.2,mouth='flat',op=.5,aL=(100+10*math.sin(t*5+i),4),aR=(40,40),lean=10,head=(L(-4,20,z),6*math.sin(t*3+i)),drop=.35*z,lR=24*z,lL=-14*z) for i,(c,x,y) in enumerate(L_)]; P_=[hand(c,True) for c,*_ in L_]; digits(lambda i,a,b:(lambda q,s_:(tuple(s_+Vector((math.sin(q*8+i)*q,2*q,11*q))),.45,0))(((t*.8+a)%1),P_[i%5]),130); amb('neon',1-.4*z); cam_((1.8-1.8*k,-5.6,2.4),(0,5,L(4.4,6.4,k)),25,4-4*k)
@@ -153,7 +153,7 @@ def _(u,d,k,t):                                                   # the mask sli
     _RAIN(t); z=ss(u/1.2); put(lyra,(0,2.4,0),6,1,wide=L(1.05,1.4,z),aR=(L(16,76,z),L(14,-40,z)),aL=(L(16,70,z),L(14,-46,z)),head=(6+3*math.sin(t*2),4*math.sin(t*3)),lean=6,side=1.5*math.sin(t*22)*z); GL(230,1.4); cam_((-.6+.5*k,-3.0+.7*k,3.8),(0,2.4,4.4),32,-3+3*k)
 @shot(sg(110),'ledge','storm2',[('ping',.9),('zap',1.2)])
 def _(u,d,k,t):                                                   # tap, tap on the hologram
-    _RAIN(t); b=max(hit(u-h,1,9) for h in(.9,1.4)); put(lyra,(0,2.5,0),-6,1,aR=(76,4),aL=(L(20,88,ss(u/.6))+8*b,-22),head=(12,8),lean=6); LCK(t,sc=.52*(1+.10*b),dz=1.1); GL(300,.6); cam_((.8-.9*k,-3.4+.4*k,3.9),(-.2,2.3,4.6),31,3-4*k)
+    _RAIN(t); b=max(hit(u-h,1,9) for h in(.9,1.4)); put(lyra,(0,2.5,0),-6,1,aR=(76,4),aL=(L(20,88,ss(u/.6))+8*b,-22),head=(12,8),lean=6); HOLO('99:00:00','g',(-.05-.15*k,1.9,6.1+.05*math.sin(t*3)),.42*(1+.10*b)); GL(300,.6); cam_((.8-.9*k,-3.4+.4*k,3.9),(-.2,2.3,4.6),31,3-4*k)
 @shot(sg(111),'void','void',[('buzz',.1),('zap',.5),('zap',1.0)])
 def _(u,d,k,t):                                                   # gold stutters
     b=int(t*19)%4==0; HOLO(spin(t) if b else '99:00:00','g',(0,1.4+.1*b,5.0),.80*(1.06 if b else 1)); put(lyra,(0,4.6,0),0,1,wide=1.3,aR=(80,20),aL=(20,20),head=(6,0)); light((1,.66,.22),(0,-.6,6.4),260*(.4 if b else 1)); cam_((-.8+.8*k,-4.2+.4*k,4.0),(0,2,4.7),29,-4+4*k,.03*b)
