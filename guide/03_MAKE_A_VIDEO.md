@@ -1,6 +1,6 @@
 # Making a video, step by step
 
-Work inside `build/`. Commands are for Git Bash on Windows.
+Work inside `build/`. Commands are for **bash**. On Windows use Git Bash: they do not work in PowerShell or cmd.
 
 ## 0. What must be installed
 
@@ -12,6 +12,7 @@ Work inside `build/`. Commands are for Git Bash on Windows.
 | A separate Python environment | see `build/requirements-voice.txt` | voice and word timing |
 
 ```
+python -m pip install numpy scipy pillow
 python -m venv venv
 venv/Scripts/python.exe -m pip install -r requirements-voice.txt
 ```
@@ -22,6 +23,12 @@ Then get the free voice model (Kokoro 1.0, Apache-2.0 licence, 354 MB together).
 mkdir -p tts_model
 curl -L -o tts_model/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
 curl -L -o tts_model/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+```
+
+Then check that nothing is missing:
+
+```
+python check_setup.py
 ```
 
 The first word-timing run also downloads the small Whisper "tiny" model.

@@ -44,7 +44,15 @@ FILM=mystory FRDIR=C:/frames/mystory OUTDIR=C:/frames/mystory_out bash film_fini
 
 `newfilm.py` starts you with a six-shot demo story. Run it once, then write your own story and shots.
 
-**Using an AI coding agent?** Give it this repository and your story, and tell it to read [AGENTS.md](AGENTS.md) first.
+## With an AI coding agent
+
+Works with any coding agent that can run commands and look at pictures. Open this folder in it and paste:
+
+> Read AGENTS.md and the guide pages it names. Run check_setup.py and help me fix what is missing. Then make a full video from the story below, word for word. Write a separate action shot for every sentence, look at the preview of every shot and fix problems before rendering. Give me the finished mp4.
+>
+> (your story)
+
+The engine, characters, places, effects, voice and sound are ready to use. The agent still has to **write the shots for your story**, about 25 to 33 for each minute, so the result depends on how carefully it works. Start with a one-minute story.
 
 ## What is in `build`
 
