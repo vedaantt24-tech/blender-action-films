@@ -1,0 +1,14 @@
+__pycache__/
+venv/
+*.wav
+*.mp3
+*.npy
+*.mp4
+*.blend*
+*.log
+build/tts_model/
+build/*/frames/
+build/*/out/
+build/*/strip/
+build/*/stills/
+build/*/preview.jpg
