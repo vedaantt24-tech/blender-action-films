@@ -33,6 +33,7 @@ You need Blender 5.3, Python 3.12, ffmpeg and a bash shell (Git Bash on Windows)
 
 ```
 cd build
+python check_setup.py                # tells you what is missing
 python newfilm.py mystory            # or: python newfilm.py mystory neon / crown
 FILM=mystory VPY=venv/Scripts/python.exe bash film_voice.sh
 FILM=mystory python film_cues.py
@@ -63,7 +64,8 @@ The engine, characters, places, effects, voice and sound are ready to use. The a
 ## Status
 
 - All four films are finished.
-- The general tools for new films were put together from the scripts of those films. Voice, word timing, cue check, preview and loading have been run on the demo story. The last steps (`film_render.sh`, `film_sound.py`, `film_finish.sh`) have not yet been run on it from start to finish.
+- The tools for new films were tested from a fresh download of this repository: the six-shot demo story went through every step, from text to a finished 1080x1920 video with voice, captions, music and effects.
+- That test ran on the computer the code was written on, with the programs already installed. A completely new computer, and other coding agents, have not been tried yet. Please open an issue if something fails.
 - Used only on Windows 11 so far.
 
 ## Licence
