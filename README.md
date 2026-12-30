@@ -17,6 +17,7 @@ story.txt -> voice -> time of every word -> shots tied to words -> frames -> cap
 
 | Page | What it covers |
 |---|---|
+| **[00 Want and do not want](guide/00_WANT_AND_DONT.md)** | **What the film must be and must not be, with a final checklist. Read this first** |
 | [01 Lessons](guide/01_LESSONS.md) | How the method developed, mistakes and fixes |
 | [02 The style](guide/02_THE_STYLE.md) | Pace, action, camera, colour, captions, with numbers |
 | [03 Make a video](guide/03_MAKE_A_VIDEO.md) | Every step and command, from story to finished file |
@@ -49,7 +50,7 @@ FILM=mystory FRDIR=C:/frames/mystory OUTDIR=C:/frames/mystory_out bash film_fini
 
 Works with any coding agent that can run commands and look at pictures. Open this folder in it and paste:
 
-> Read AGENTS.md and the guide pages it names. Run check_setup.py and help me fix what is missing. Then make a full video from the story below, word for word. Write a separate action shot for every sentence, look at the preview of every shot and fix problems before rendering. Give me the finished mp4.
+> Read AGENTS.md, guide/00_WANT_AND_DONT.md and the other guide pages it names. Run check_setup.py and help me fix what is missing. Then make a full video from the story below, word for word. Write a separate action shot for every sentence, look at the preview of every shot and fix problems before rendering. Go through the checklist in 00_WANT_AND_DONT.md, then give me the finished mp4.
 >
 > (your story)
 

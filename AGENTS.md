@@ -4,6 +4,8 @@ This repository makes vertical, narrated action films with Blender and Python. T
 
 ## Rules
 
+**Read [guide/00_WANT_AND_DONT.md](guide/00_WANT_AND_DONT.md) first.** It lists what the film must be and must not be, and ends with a checklist that you must go through before you deliver. The rules below are the short version.
+
 1. **Every shot shows a character doing something.** No posed pictures with a moving camera. This matters more than anything else.
 2. Use the story text word for word.
 3. **You must write the shots yourself.** There is no automatic story-to-shots step. Expect 25 to 33 shots for each minute, each one a small Python function made for its sentence. Do not reuse one generic shot, and do not shorten the story to save work.
@@ -25,11 +27,12 @@ This repository makes vertical, narrated action films with Blender and Python. T
 
 ## Order of work
 
-1. Read `guide/02_THE_STYLE.md`, `guide/03_MAKE_A_VIDEO.md` and `guide/04_CODE_REFERENCE.md`. Use `05` to `07` when you need an effect or a sound.
+1. Read `guide/00_WANT_AND_DONT.md`, `guide/02_THE_STYLE.md`, `guide/03_MAKE_A_VIDEO.md` and `guide/04_CODE_REFERENCE.md`. Use `05` to `07` when you need an effect or a sound.
 2. `python check_setup.py`, and fix what it lists.
 3. `python newfilm.py NAME` (add `crown` or `neon` for more characters and places). Make the six-shot demo film first if this computer has never made one.
 4. Put the story in `NAME/story.txt`, make the voice, and print the sentence times.
 5. List the people, places and props the story needs. Reuse what exists and build the rest in `NAME_cast.py`.
 6. Write the shots in parts of 40 to 90. Read a few shots in `golden_s1.py`, `pit_s2.py` or `zero_s1.py` first: they show the expected quality. After each part run `film_cues.py` and `film_preview.sh`, and look.
 7. Render, make the sound, join, and check, as in guide 03.
-8. Give the user `NAME/NAME_full.mp4`.
+8. Go through the checklist in `guide/00_WANT_AND_DONT.md` and fix every "no".
+9. Give the user `NAME/NAME_full.mp4`.

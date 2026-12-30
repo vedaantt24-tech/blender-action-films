@@ -1,5 +1,7 @@
 # Making a video, step by step
 
+Read [00_WANT_AND_DONT.md](00_WANT_AND_DONT.md) before you start, and go through its checklist at the end.
+
 Work inside `build/`. Commands are for **bash**. On Windows use Git Bash: they do not work in PowerShell or cmd.
 
 ## 0. What must be installed
